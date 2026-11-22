@@ -4,7 +4,7 @@ A hands-on, lab-first roadmap I'm following in public to learn how to secure **A
 
 > 🎯 **Target role:** Remote PAM / Identity Security Engineer in **healthcare or banking**, with **AI agent security** as my edge: controlling who and what (people, vendors and AI agents) gets into critical systems, hands-on in Linux, Python and the CLI.
 
-> Started: November 2026 · Status: 🟢 In progress · Current phase: **Phase 0: Foundations**
+> Started: November 2026 · Status: 🟢 In progress · Current phase: **Phase 0: Foundations** 
 
 ---
 
