@@ -4,7 +4,7 @@
 **Verdict:** Malicious (credential phishing, Microsoft brand impersonation)  
 **MITRE ATT&CK:** T1566.002 Phishing: Spearphishing Link  
 **Tools:** header analysis, URL reputation lookup, sandbox, CyberChef (defanging IOCs)  
-**GRC follow-up:** [Lab 002: Credential Phishing Investigation](../../GRC-Labs/Analysis-After-It-Happens/Lab-002-Phishing-Investigation.md)
+**GRC follow-up:** [Lab 002: Credential Phishing Investigation](https://github.com/atoz-guy/GRC-Governance-Risk-Compliance/blob/main/GRC-Labs/Analysis-After-It-Happens/Lab-002-Phishing-Investigation.md)
 
 ---
 

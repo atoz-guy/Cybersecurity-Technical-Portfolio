@@ -31,4 +31,4 @@ Hands-on defensive security work from TCM Security's Practical SOC Analyst Assoc
 
 There's also a [phishing report template](phishing-template) I use for write-ups.
 
-For the GRC side of these investigations (risk scores, NIST controls, ServiceNow tracking), see [GRC-Labs](../GRC-Labs).
+For the GRC side of these investigations (risk scores, NIST controls, ServiceNow tracking), see [GRC-Labs](https://github.com/atoz-guy/GRC-Governance-Risk-Compliance/tree/main/GRC-Labs).
