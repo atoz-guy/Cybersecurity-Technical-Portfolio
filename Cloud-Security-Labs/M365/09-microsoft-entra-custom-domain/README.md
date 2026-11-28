@@ -11,7 +11,7 @@
 
 Move my tenant off the default `.onmicrosoft.com` address and onto my own business domain, `atozcyberlabs.com`. That meant proving to Microsoft that I own the domain, then changing the admin account's display name and sign-in name to match the business.
 
-This was done in my real tenant for my business, ATOZ Cyber Labs, not a throwaway lab.
+This was done in my real tenant for my business, AtoZ CyberLabs, not a throwaway lab.
 
 ---
 
