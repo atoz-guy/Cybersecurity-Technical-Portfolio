@@ -8,7 +8,7 @@ Hands-on defensive security work from TCM Security's Practical SOC Analyst Assoc
 
 ## Tools and skills
 
-- **Network analysis:** Wireshark, tcpdump, Snort
+- **Network analysis:** Wireshark, tcpdump
 - **Endpoint detection:** LimaCharlie (EDR), Sysmon, Windows Event Logs
 - **SIEM and logs:** Splunk (SPL), log correlation and pattern matching 
 - **Threat intel:** YARA rules, MITRE ATT&CK mapping, MISP, CyberChef (defanging IOCs)
@@ -21,7 +21,6 @@ Hands-on defensive security work from TCM Security's Practical SOC Analyst Assoc
 | 01 | [Phishing email analysis](challenge1-phishing-emails) | Email triage, IoC identification |
 | 02 | [tcpdump](challenge2-tcpdump) | Packet capture, traffic filtering |
 | 03 | [Wireshark](challenge3-wireshark) | Protocol and traffic analysis |
-| 04 | [Snort](challenge4-snort) | IDS rules and alerts |
 | 05 | [Log analysis (Splunk)](challenge5-log-analysis) | SPL searches, log correlation |
 | 06 | [Windows endpoint](challenge6-windows-endpoint) | EDR triage, Sysmon, event logs |
 | 07 | [Linux endpoint](challenge7-linux-endpoint) | Linux logs and process triage |
